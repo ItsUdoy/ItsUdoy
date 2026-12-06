@@ -23,7 +23,7 @@
 <circle cx="68" cy="18.0" r="6" fill="#27c93f"/>
 <text class="title" x="500.0" y="22.0" text-anchor="middle">ItsUdoy@github: ~/projects</text>
 <text x="24.0" y="74.0" xml:space="preserve" textLength="260.4" lengthAdjust="spacing"><tspan class="p">$ </tspan><tspan class="t">ls ~/projects --sort=favorite</tspan></text>
-<text x="24.0" y="107.6" xml:space="preserve" textLength="554.4" lengthAdjust="spacing"><tspan class="d">  </tspan><tspan class="b">pacman-game/      </tspan><tspan class="k">Java · games &amp; AI       </tspan><tspan class="m">6 commits · +29.0k LOC</tspan></text>
+<text x="24.0" y="107.6" xml:space="preserve" textLength="562.8" lengthAdjust="spacing"><tspan class="d">  </tspan><tspan class="b">pacman-game/      </tspan><tspan class="k">Java · games &amp; AI       </tspan><tspan class="m">14 commits · +44.1k LOC</tspan></text>
 <text x="24.0" y="124.4" xml:space="preserve" textLength="789.6" lengthAdjust="spacing"><tspan class="d">  └─ </tspan><tspan class="t">classic Pac-Man in Java OOP — multi-map navigation, ghost AI, live scoring, life tracking</tspan></text>
 <text x="24.0" y="158.0" xml:space="preserve" textLength="369.6" lengthAdjust="spacing"><tspan class="d">  </tspan><tspan class="b">pharmacy-sys/     </tspan><tspan class="k">Java · systems          </tspan></text>
 <text x="24.0" y="174.8" xml:space="preserve" textLength="722.4" lengthAdjust="spacing"><tspan class="d">  └─ </tspan><tspan class="t">academic pharmacy management — medicine catalog, dosage selection, cart &amp; billing</tspan></text>

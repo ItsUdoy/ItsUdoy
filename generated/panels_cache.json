@@ -3,60 +3,14 @@
   "languages": {
     "Java": 305159,
     "C": 16665,
-    "HTML": 16753,
+    "HTML": 17181,
     "JavaScript": 7267,
-    "CSS": 16566,
-    "TypeScript": 463164,
+    "CSS": 37901,
+    "TypeScript": 581796,
     "Batchfile": 1311,
     "Python": 59178
   },
   "calendar": [
-    {
-      "contributionDays": [
-        {
-          "date": "2025-11-30",
-          "weekday": 0,
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-01",
-          "weekday": 1,
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-02",
-          "weekday": 2,
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-03",
-          "weekday": 3,
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-04",
-          "weekday": 4,
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-05",
-          "weekday": 5,
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-06",
-          "weekday": 6,
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -2013,7 +1967,7 @@
           "date": "2026-09-30",
           "weekday": 3,
           "contributionCount": 3,
-          "contributionLevel": "SECOND_QUARTILE"
+          "contributionLevel": "THIRD_QUARTILE"
         },
         {
           "date": "2026-10-01",
@@ -2151,7 +2105,7 @@
           "date": "2026-10-21",
           "weekday": 3,
           "contributionCount": 3,
-          "contributionLevel": "SECOND_QUARTILE"
+          "contributionLevel": "THIRD_QUARTILE"
         },
         {
           "date": "2026-10-22",
@@ -2301,7 +2255,7 @@
           "date": "2026-11-13",
           "weekday": 5,
           "contributionCount": 3,
-          "contributionLevel": "SECOND_QUARTILE"
+          "contributionLevel": "THIRD_QUARTILE"
         },
         {
           "date": "2026-11-14",
@@ -2329,7 +2283,7 @@
           "date": "2026-11-17",
           "weekday": 2,
           "contributionCount": 4,
-          "contributionLevel": "THIRD_QUARTILE"
+          "contributionLevel": "FOURTH_QUARTILE"
         },
         {
           "date": "2026-11-18",
@@ -2444,6 +2398,16 @@
         {
           "date": "2026-12-05",
           "weekday": 6,
+          "contributionCount": 10,
+          "contributionLevel": "FOURTH_QUARTILE"
+        }
+      ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-12-06",
+          "weekday": 0,
           "contributionCount": 0,
           "contributionLevel": "NONE"
         }
