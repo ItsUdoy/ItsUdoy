@@ -25,12 +25,6 @@
       "additions": 709,
       "deletions": 0
     },
-    "ItsUdoy/B13-A01-Knowledge-Vault": {
-      "head_oid": "e876af34573ee469a646d41432c4adc6ec7973b9",
-      "commits": 2,
-      "additions": 650,
-      "deletions": 148
-    },
     "ItsUdoy/PacMan-Game-3.5": {
       "head_oid": "3f8cc531bf42e6167d5dea85ec994435a14bb03b",
       "commits": 14,
@@ -44,7 +38,7 @@
       "deletions": 6263
     },
     "ItsUdoy/ItsUdoy": {
-      "head_oid": "4ba97df2ab97c2fac3b69228f027a8b628598c6f",
+      "head_oid": "6f448bc43485c3c8e3f48091f9fd68385fc94d59",
       "commits": 5,
       "additions": 6086,
       "deletions": 84
